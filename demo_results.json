@@ -1,0 +1,590 @@
+{
+  "prompts": [
+    "As a clinical pharmacist, what is the efficacy of gabapentin for acute pain management after trauma surgery compared to placebo?",
+    "As a clinical pharmacist, what is the optimal gabapentin dosage regimen for postoperative pain control following trauma surgery?",
+    "As a clinical pharmacist, what are the common adverse effects associated with gabapentin use in trauma surgery patients?",
+    "As a clinical pharmacist, how does gabapentin compare to other analgesics (e.g., opioids, NSAIDs) for pain management after trauma surgery?",
+    "As a clinical pharmacist, does gabapentin reduce opioid consumption in patients undergoing trauma surgery?",
+    "As a clinical pharmacist, what are the risk factors for gabapentin-related adverse events in postoperative trauma patients?"
+  ],
+  "keywords": [
+    [
+      "gabapentin",
+      "acute pain",
+      "trauma surgery",
+      "efficacy",
+      "placebo"
+    ],
+    [
+      "gabapentin",
+      "postoperative pain",
+      "trauma surgery",
+      "dosage regimen",
+      "analgesia"
+    ],
+    [
+      "gabapentin",
+      "adverse effects",
+      "trauma surgery",
+      "postoperative pain",
+      "side effects"
+    ],
+    [
+      "gabapentin",
+      "analgesics",
+      "postoperative pain",
+      "trauma surgery",
+      "pain management"
+    ],
+    [
+      "gabapentin",
+      "opioid consumption",
+      "trauma surgery",
+      "postoperative pain",
+      "pain management"
+    ],
+    [
+      "gabapentin",
+      "adverse events",
+      "trauma",
+      "postoperative",
+      "risk factors"
+    ]
+  ],
+  "pubmed_papers": [
+    {
+      "title": "Feasibility of gabapentin as an intervention for neurorecovery after an acute spinal cord injury: Protocol.",
+      "authors": [
+        "James R Wilson",
+        "Samuel Doty",
+        "Jordan C Petitt",
+        "Mohamed El-Abtah",
+        "John J Francis",
+        "Megan G Sharpe",
+        "Michael L Kelly",
+        "Kim D Anderson"
+      ],
+      "year": "2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36419530/"
+    },
+    {
+      "title": "Comparison of efficacy of gabapentin and memantine premedication in laparoscopic cholecystectomies for postoperative pain relief - A randomised placebo controlled trial.",
+      "authors": [
+        "Sujitha Reddy Karri",
+        "Kavitha Jayaram",
+        "Annekiran Kumar",
+        "Padmaja Durga"
+      ],
+      "year": "2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34321685/"
+    },
+    {
+      "title": "Safety, Tolerability, and Efficacy of Pain Reduction by Gabapentin for Acute Headache and Meningismus After Aneurysmal Subarachnoid Hemorrhage: A Pilot Study.",
+      "authors": [
+        "Laxmi P Dhakal",
+        "Marion T Turnbull",
+        "Daniel A Jackson",
+        "Emily Edwards",
+        "David O Hodge",
+        "Neeharika Thottempudi",
+        "Prasuna Kamireddi",
+        "Oluwaseun O Akinduro",
+        "David A Miller",
+        "James F Meschia",
+        "William D Freeman"
+      ],
+      "year": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32849209/"
+    },
+    {
+      "title": "Pre-emptive and preventive opioids for postoperative pain in adults undergoing all types of surgery.",
+      "authors": [
+        "Brett Doleman",
+        "Jo Leonardi-Bee",
+        "Thomas P Heinink",
+        "Debamita Bhattacharjee",
+        "Jon N Lund",
+        "John P Williams"
+      ],
+      "year": "2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30521692/"
+    },
+    {
+      "title": "The efficacy of gabapentin in reducing pain intensity and morphine consumption after breast cancer surgery: A meta-analysis.",
+      "authors": [
+        "Yunfeng Jiang",
+        "Junhong Li",
+        "Huasheng Lin",
+        "Qiaotong Huang",
+        "Tongbiao Wang",
+        "Shijie Zhang",
+        "Qing Zhang",
+        "Zheng Rong",
+        "Jun Xiong"
+      ],
+      "year": "2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30235654/"
+    },
+    {
+      "title": "Postoperative Pain Management With Ketorolac, Acetaminophen, and Gabapentin in Femoral Shaft Fractures: A Prospective Cohort Study.",
+      "authors": [
+        "Hans Hess Arcelay",
+        "Jos\u00e9 I Acosta Julbe",
+        "Alexandra M Claudio-Marcano",
+        "Francis X Cede\u00f1o Rodriguez",
+        "Edgardo Martinez",
+        "Ruben Tresgallo",
+        "Norman Ramirez Lluch",
+        "Luis Lojo-Sojo"
+      ],
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40359133/"
+    },
+    {
+      "title": "Transition to Nonopioid Analgesia Does Not Impair Pain Control After Major Aesthetic Plastic Surgery.",
+      "authors": [
+        "Thu-Hoai C Nguyen",
+        "Nicholas F Lombana",
+        "Dmitry Zavlin",
+        "Clayton L Moliver"
+      ],
+      "year": "2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29608639/"
+    },
+    {
+      "title": "A comprehensive multimodal pain treatment reduces opioid consumption after multilevel spine surgery.",
+      "authors": [
+        "Ole Mathiesen",
+        "Benny Dahl",
+        "Berit A Thomsen",
+        "Birgitte Kitter",
+        "Nan Sonne",
+        "J\u00f8rgen B Dahl",
+        "Henrik Kehlet"
+      ],
+      "year": "2013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23681498/"
+    },
+    {
+      "title": "Multimodal analgesic treatment in video-assisted thoracic surgery lobectomy using an intraoperative intercostal catheter.",
+      "authors": [
+        "Kim Wildgaard",
+        "Rene H Petersen",
+        "Henrik J Hansen",
+        "Hasse M\u00f8ller-S\u00f8rensen",
+        "Thomas K Ringsted",
+        "Henrik Kehlet"
+      ],
+      "year": "2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22219442/"
+    },
+    {
+      "title": "Comparison of perioperative oral multimodal analgesia versus IV PCA for spine surgery.",
+      "authors": [
+        "Sharad Rajpal",
+        "Debra B Gordon",
+        "Teresa A Pellino",
+        "Andrea L Strayer",
+        "Denise Brost",
+        "Gregory R Trost",
+        "Thomas A Zdeblick",
+        "Daniel K Resnick"
+      ],
+      "year": "2010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20375829/"
+    },
+    {
+      "title": "Effect of Preoperative Oral Gabapentin on Postoperative Pain, Opioid Use, and Hospital Stay in Patients Undergoing Sleeve Gastrectomy: A Prospective Observational Study.",
+      "authors": [
+        "Mohammad Aboelnaga",
+        "Hesham Abdallah",
+        "Islam E Abdelhady",
+        "Ahmed M Elkhadrawy",
+        "Mohamed A Aly",
+        "Ahmed Abdelghany",
+        "Yomna H Elwan",
+        "Ashraf Osama",
+        "Mohammed A Kandil",
+        "Ahmed S Yousef"
+      ],
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40821133/"
+    },
+    {
+      "title": "Postoperative Pain Management With Ketorolac, Acetaminophen, and Gabapentin in Femoral Shaft Fractures: A Prospective Cohort Study.",
+      "authors": [
+        "Hans Hess Arcelay",
+        "Jos\u00e9 I Acosta Julbe",
+        "Alexandra M Claudio-Marcano",
+        "Francis X Cede\u00f1o Rodriguez",
+        "Edgardo Martinez",
+        "Ruben Tresgallo",
+        "Norman Ramirez Lluch",
+        "Luis Lojo-Sojo"
+      ],
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40359133/"
+    },
+    {
+      "title": "Perioperative Pain Management for Major Limb Amputation - A Systematic-Narrative Hybrid Review.",
+      "authors": [
+        "Floris V Raasveld",
+        "Seamus P Caragher",
+        "Nicolas Kumar",
+        "Carla H Lehle",
+        "Ahish Chitneni",
+        "Ian L Valerio",
+        "Kyle R Eberlin",
+        "David Hao"
+      ],
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40095222/"
+    },
+    {
+      "title": "Postoperative opioid consumption patterns diverge between propensity matched patients undergoing traumatic and elective cervical spine fusion.",
+      "authors": [
+        "Nicholas B Pohl",
+        "Rajkishen Narayanan",
+        "Yunsoo Lee",
+        "Michael A McCurdy",
+        "Michael V Carter",
+        "Elijah Hoffman",
+        "Sebastian I Fras",
+        "Michael Vo",
+        "Ian David Kaye",
+        "John J Mangan",
+        "Mark F Kurd",
+        "Jose A Canseco",
+        "Alan S Hilibrand",
+        "Alexander R Vaccaro",
+        "Gregory D Schroeder",
+        "Christopher K Kepler"
+      ],
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38880487/"
+    },
+    {
+      "title": "Effects of Gabapentin on Emergence Delirium in Pediatric Tonsillectomy/Adenoidectomy Patients: A Post-Hoc Analysis.",
+      "authors": [
+        "Emily Tuggle",
+        "Margaret Gettis",
+        "Ann-Marie Brown",
+        "Leslie Jeter",
+        "Akane Fujimoto"
+      ],
+      "year": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37788180/"
+    },
+    {
+      "title": "Effect of Preoperative Oral Gabapentin on Postoperative Pain, Opioid Use, and Hospital Stay in Patients Undergoing Sleeve Gastrectomy: A Prospective Observational Study.",
+      "authors": [
+        "Mohammad Aboelnaga",
+        "Hesham Abdallah",
+        "Islam E Abdelhady",
+        "Ahmed M Elkhadrawy",
+        "Mohamed A Aly",
+        "Ahmed Abdelghany",
+        "Yomna H Elwan",
+        "Ashraf Osama",
+        "Mohammed A Kandil",
+        "Ahmed S Yousef"
+      ],
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40821133/"
+    },
+    {
+      "title": "Gabapentin for Pain Management after Major Surgery: A Placebo-controlled, Double-blinded, Randomized Clinical Trial (the GAP Study).",
+      "authors": [
+        "Sarah Baos",
+        "Mandy Lui",
+        "Terrie Walker-Smith",
+        "Maria Pufulete",
+        "David Messenger",
+        "Reyad Abbadi",
+        "Tim Batchelor",
+        "Gianluca Casali",
+        "Mark Edwards",
+        "Nick Goddard",
+        "Mohammed Abu Hilal",
+        "Aiman Alzetani",
+        "Marius Vaida",
+        "Petr Martinovsky",
+        "Palinikumar Saravanan",
+        "Tim Cook",
+        "Rajiv Malhotra",
+        "Anna Simpson",
+        "Ross Little",
+        "Sarah Wordsworth",
+        "Elizabeth Stokes",
+        "Jingjing Jiang",
+        "Barnaby Reeves",
+        "Lucy Culliford",
+        "Laura Collett",
+        "Rachel Maishman",
+        "Nilesh Chauhan",
+        "Liz McCullagh",
+        "Holly McKeon",
+        "Samantha Abbs",
+        "Jenny Lamb",
+        "Anna Gilbert",
+        "Chloe Hughes",
+        "David Wynick",
+        "Gianni Angelini",
+        "Mike Grocott",
+        "Ben Gibbison",
+        "Chris A Rogers"
+      ],
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40663783/"
+    },
+    {
+      "title": "Postoperative Pain Management With Ketorolac, Acetaminophen, and Gabapentin in Femoral Shaft Fractures: A Prospective Cohort Study.",
+      "authors": [
+        "Hans Hess Arcelay",
+        "Jos\u00e9 I Acosta Julbe",
+        "Alexandra M Claudio-Marcano",
+        "Francis X Cede\u00f1o Rodriguez",
+        "Edgardo Martinez",
+        "Ruben Tresgallo",
+        "Norman Ramirez Lluch",
+        "Luis Lojo-Sojo"
+      ],
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40359133/"
+    },
+    {
+      "title": "Comparing the effects of pre-emptive oxycodone, diclofenac, and gabapentin on postoperative pain after tibia fracture surgery: A randomized clinical trail.",
+      "authors": [
+        "Ramin Abrishami",
+        "Mehri Farhang Ranjbar",
+        "Amirreza Modir",
+        "Seyyed Kamal Hejazi"
+      ],
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38988418/"
+    },
+    {
+      "title": "Postoperative opioid consumption patterns diverge between propensity matched patients undergoing traumatic and elective cervical spine fusion.",
+      "authors": [
+        "Nicholas B Pohl",
+        "Rajkishen Narayanan",
+        "Yunsoo Lee",
+        "Michael A McCurdy",
+        "Michael V Carter",
+        "Elijah Hoffman",
+        "Sebastian I Fras",
+        "Michael Vo",
+        "Ian David Kaye",
+        "John J Mangan",
+        "Mark F Kurd",
+        "Jose A Canseco",
+        "Alan S Hilibrand",
+        "Alexander R Vaccaro",
+        "Gregory D Schroeder",
+        "Christopher K Kepler"
+      ],
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38880487/"
+    },
+    {
+      "title": "Effect of Preoperative Oral Gabapentin on Postoperative Pain, Opioid Use, and Hospital Stay in Patients Undergoing Sleeve Gastrectomy: A Prospective Observational Study.",
+      "authors": [
+        "Mohammad Aboelnaga",
+        "Hesham Abdallah",
+        "Islam E Abdelhady",
+        "Ahmed M Elkhadrawy",
+        "Mohamed A Aly",
+        "Ahmed Abdelghany",
+        "Yomna H Elwan",
+        "Ashraf Osama",
+        "Mohammed A Kandil",
+        "Ahmed S Yousef"
+      ],
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40821133/"
+    },
+    {
+      "title": "The Impact of Gabapentinoids on Pain-Related Outcomes after Knee and Hip Surgery: A Systematic Review with Meta-Analysis of Randomized Controlled Trials.",
+      "authors": [
+        "Dmitriy Viderman",
+        "Mina Aubakirova",
+        "Azamat Salamat",
+        "Dastan Kaldybayev",
+        "Nurzhamal Sadir",
+        "Ramil Tankacheyev",
+        "Yerkin G Abdildin"
+      ],
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39064245/"
+    },
+    {
+      "title": "Postoperative opioid consumption patterns diverge between propensity matched patients undergoing traumatic and elective cervical spine fusion.",
+      "authors": [
+        "Nicholas B Pohl",
+        "Rajkishen Narayanan",
+        "Yunsoo Lee",
+        "Michael A McCurdy",
+        "Michael V Carter",
+        "Elijah Hoffman",
+        "Sebastian I Fras",
+        "Michael Vo",
+        "Ian David Kaye",
+        "John J Mangan",
+        "Mark F Kurd",
+        "Jose A Canseco",
+        "Alan S Hilibrand",
+        "Alexander R Vaccaro",
+        "Gregory D Schroeder",
+        "Christopher K Kepler"
+      ],
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38880487/"
+    },
+    {
+      "title": "Role of gabapentinoids in post-operative pain management in thoracic surgeries: A single-centre propensity score-matched audit.",
+      "authors": [
+        "Dhanashri R Karkhanis",
+        "Sumitra G Bakshi",
+        "Jigeeshu V Divatia",
+        "Sadhana Kannan"
+      ],
+      "year": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37065961/"
+    },
+    {
+      "title": "Managing Perioperative Pain After Anterior Cruciate Ligament (ACL) Reconstruction: Perspectives from a Sports Medicine Surgeon.",
+      "authors": [
+        "Ioanna K Bolia",
+        "Aryan Haratian",
+        "Jennifer A Bell",
+        "Laith K Hasan",
+        "Nima Saboori",
+        "Ryan Palmer",
+        "Frank A Petrigliano",
+        "Alexander E Weber"
+      ],
+      "year": "2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34512045/"
+    },
+    {
+      "title": "[Catheter-related bladder discomfort in post-anaesthesia care unit].",
+      "authors": [
+        "P Tauzin-Fin",
+        "L Stecken",
+        "F Sztark"
+      ],
+      "year": "2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22749555/"
+    }
+  ],
+  "web_results": [
+    {
+      "title": "Gabapentin for Pain Management after Major Surgery: A Placebo ...",
+      "snippet": "Gabapentin is an anticonvulsant medication with approval for use in neuropathic pain and epileptic disorders. It is frequently added to multimodal analgesic ...",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12416896/",
+      "source": null
+    },
+    {
+      "title": "Gabapentin for Pain Management after Major Surgery: A Placebo ...",
+      "snippet": "Gabapentin for Pain Management after Major Surgery: A Placebo-controlled, Double-blinded, Randomized Clinical Trial (the GAP Study) \u00b7 Abstract.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40663783/",
+      "source": null
+    },
+    {
+      "title": "Effect of Perioperative Gabapentin on Postoperative Pain Resolution ...",
+      "snippet": "Seventy-two hours of perioperative gabapentin use may promote opioid cessation after surgery and decrease the duration of postoperative opioid use.",
+      "url": "https://jamanetwork.com/journals/jamasurgery/fullarticle/2664958",
+      "source": null
+    },
+    {
+      "title": "Antineuropathic Pain Management After Orthopedic Surgery",
+      "snippet": "Conclusion. Gabapentin, pregabalin, and duloxetine have potential to further decrease post-operative pain and lower opioid dependency. This ...",
+      "url": "https://orthopedicreviews.openmedicalpublishing.org/article/93012-antineuropathic-pain-management-after-orthopedic-surgery-a-systematic-review",
+      "source": null
+    },
+    {
+      "title": "A double-blind, randomized controlled trial of gabapentin vs ...",
+      "snippet": "We hypothesized that gabapentin, as compared to placebo, would both improve acute pain control and decrease narcotic use among critically ill patients with rib ...",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0020138318302730",
+      "source": null
+    },
+    {
+      "title": "Gabapentin in Acute Postoperative Pain Management - PMC",
+      "snippet": "Gabapentin is a novel drug used for the treatment of postoperative pain with antihyperalgesic properties and a unique mechanism of action.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4009126/",
+      "source": null
+    },
+    {
+      "title": "Curb Your Enthusiasm: Should Gabapentinoids Be a Routine ...",
+      "snippet": "Serious side effects have been reported in recent trials where the use of gabapentinoids have shown an increased odds of postoperative ...",
+      "url": "https://asra.com/news-publications/asra-newsletter/newsletter-item/asra-news/2022/05/01/curb-your-enthusiasm-should-gabapentinoids-be-a-routine-component-of-multimodal-analgesia",
+      "source": null
+    },
+    {
+      "title": "The use of gabapentin in the management of postoperative pain ...",
+      "snippet": "[26] suggested that 600 mg of gabapentin was the best dose. However, Khan et al. [27] found that the pain scores were lower in groups receiving ...",
+      "url": "https://josr-online.biomedcentral.com/articles/10.1186/s13018-016-0412-z",
+      "source": null
+    },
+    {
+      "title": "Perioperative Gabapentin Use and In-Hospital Adverse Clinical ...",
+      "snippet": "In this cohort study, we found that perioperative gabapentin use was associated with modestly increased risk of delirium, new antipsychotic use, and pneumonia ...",
+      "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2796501",
+      "source": null
+    },
+    {
+      "title": "The use of gabapentin for post-operative and post-traumatic pain in ...",
+      "snippet": "Minor side effects-mostly somnolence and dizziness-occurred in 18 patients (40.0%), causing 3 patients (6.7%) to discontinue gabapentin. Overall, 33 patients ( ...",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16581258/",
+      "source": null
+    },
+    {
+      "title": "[PDF] Gabapentin for Postoperative Pain - Surgicalcriticalcare.net",
+      "snippet": "Higher doses seem to show a decrease in postoperative pain, a reduction in opioid requirement, and reduction in opioid related adverse effects such as nausea, ...",
+      "url": "https://www.surgicalcriticalcare.net/Guidelines/Gabapentin%202023.pdf",
+      "source": null
+    },
+    {
+      "title": "Use of gabapentin for perioperative pain control \u2013 A meta-analysis",
+      "snippet": "Gabapentin improves the analgesic efficacy of opioids both at rest and with movement, reduces analgesic consumption and opioid-related adverse effects.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2670715/",
+      "source": null
+    },
+    {
+      "title": "Gabapentin as an Adjunct to Standard Postoperative Pain ...",
+      "snippet": "Gabapentinoids have been shown to both decrease postoperative pain and, secondarily, decrease opiate dependence.",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1067251618300590",
+      "source": null
+    },
+    {
+      "title": "Effect of Gabapentin on Morphine Consumption and Pain after ...",
+      "snippet": "Conclusions: A single oral dose of 1200mg gabapentin resulted in a substantial reduction in postoperative morphine consumption and pain scores after surgical ...",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3955940/",
+      "source": null
+    },
+    {
+      "title": "Risk of major adverse events associated with gabapentinoid and ...",
+      "snippet": "Opioid-gabapentinoid combination therapy could be associated with an increased risk of CNS depression and mortality, despite tolerable GI adverse events.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9593000/",
+      "source": null
+    },
+    {
+      "title": "Risk of adverse outcomes during gabapentinoid therapy and factors ...",
+      "snippet": "This study aimed to investigate the risk of serious adverse outcomes (drug misuse, overdose, major trauma), and their risk factors, in primary care patients ...",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11404328/",
+      "source": null
+    },
+    {
+      "title": "Gabapentinoids and Risk of Hip Fracture | Geriatrics - JAMA Network",
+      "snippet": "Gabapentinoid use was associated with an increased risk of hip fractures, especially in patients who were frail or had chronic kidney disease.",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2826109",
+      "source": null
+    },
+    {
+      "title": "Serious breathing difficulties with gabapentin and pregabalin - FDA",
+      "snippet": "Observational studies suggest that patients exposed to preoperative gabapentinoids have an increased risk of postoperative respiratory ...",
+      "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-serious-breathing-problems-seizure-and-nerve-pain-medicines-gabapentin-neurontin",
+      "source": null
+    }
+  ]
+}
